@@ -1,0 +1,67 @@
+{
+  "symbolic": [
+    {
+      "m": 0.2,
+      "exact_homogeneous_ranks": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total_complex_dimension": 30,
+      "PDE_columns_checked": 33
+    },
+    {
+      "m": 0.25,
+      "exact_homogeneous_ranks": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total_complex_dimension": 30,
+      "PDE_columns_checked": 33
+    },
+    {
+      "m": 0.3,
+      "exact_homogeneous_ranks": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total_complex_dimension": 30,
+      "PDE_columns_checked": 33
+    }
+  ],
+  "quadrature_and_normal": [
+    {
+      "m": 0.2,
+      "independent_gram_error": 2.0702134236282806e-13,
+      "normal_finite_difference_relative_error": 1.4550707182609927e-10,
+      "gradient_gram_minimum_eigenvalue": -3.9607678908268044e-14
+    },
+    {
+      "m": 0.25,
+      "independent_gram_error": 2.1275669708488166e-13,
+      "normal_finite_difference_relative_error": 1.5169774874543066e-10,
+      "gradient_gram_minimum_eigenvalue": -1.8161299120010828e-14
+    }
+  ],
+  "passed": true
+}

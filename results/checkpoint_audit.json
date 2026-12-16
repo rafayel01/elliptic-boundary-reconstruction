@@ -1,0 +1,488 @@
+{
+  "passed": true,
+  "neural_models": [
+    {
+      "setting": "main",
+      "method": "mlp",
+      "seed": 17,
+      "epoch": 38
+    },
+    {
+      "setting": "main",
+      "method": "mlp",
+      "seed": 29,
+      "epoch": 236
+    },
+    {
+      "setting": "main",
+      "method": "mlp",
+      "seed": 43,
+      "epoch": 40
+    },
+    {
+      "setting": "main",
+      "method": "mlp",
+      "seed": 71,
+      "epoch": 178
+    },
+    {
+      "setting": "main",
+      "method": "mlp",
+      "seed": 101,
+      "epoch": 70
+    },
+    {
+      "setting": "main",
+      "method": "lista",
+      "seed": 17,
+      "epoch": 296
+    },
+    {
+      "setting": "main",
+      "method": "lista",
+      "seed": 29,
+      "epoch": 279
+    },
+    {
+      "setting": "main",
+      "method": "lista",
+      "seed": 43,
+      "epoch": 293
+    },
+    {
+      "setting": "main",
+      "method": "lista",
+      "seed": 71,
+      "epoch": 288
+    },
+    {
+      "setting": "main",
+      "method": "lista",
+      "seed": 101,
+      "epoch": 295
+    },
+    {
+      "setting": "eight",
+      "method": "mlp",
+      "seed": 17,
+      "epoch": 279
+    },
+    {
+      "setting": "eight",
+      "method": "mlp",
+      "seed": 29,
+      "epoch": 280
+    },
+    {
+      "setting": "eight",
+      "method": "mlp",
+      "seed": 43,
+      "epoch": 299
+    },
+    {
+      "setting": "eight",
+      "method": "mlp",
+      "seed": 71,
+      "epoch": 297
+    },
+    {
+      "setting": "eight",
+      "method": "mlp",
+      "seed": 101,
+      "epoch": 285
+    },
+    {
+      "setting": "eight",
+      "method": "lista",
+      "seed": 17,
+      "epoch": 293
+    },
+    {
+      "setting": "eight",
+      "method": "lista",
+      "seed": 29,
+      "epoch": 293
+    },
+    {
+      "setting": "eight",
+      "method": "lista",
+      "seed": 43,
+      "epoch": 299
+    },
+    {
+      "setting": "eight",
+      "method": "lista",
+      "seed": 71,
+      "epoch": 300
+    },
+    {
+      "setting": "eight",
+      "method": "lista",
+      "seed": 101,
+      "epoch": 287
+    },
+    {
+      "setting": "geometry",
+      "method": "mlp",
+      "seed": 17,
+      "epoch": 88
+    },
+    {
+      "setting": "geometry",
+      "method": "mlp",
+      "seed": 29,
+      "epoch": 90
+    },
+    {
+      "setting": "geometry",
+      "method": "mlp",
+      "seed": 43,
+      "epoch": 166
+    },
+    {
+      "setting": "geometry",
+      "method": "mlp",
+      "seed": 71,
+      "epoch": 133
+    },
+    {
+      "setting": "geometry",
+      "method": "mlp",
+      "seed": 101,
+      "epoch": 142
+    },
+    {
+      "setting": "geometry",
+      "method": "lista",
+      "seed": 17,
+      "epoch": 289
+    },
+    {
+      "setting": "geometry",
+      "method": "lista",
+      "seed": 29,
+      "epoch": 298
+    },
+    {
+      "setting": "geometry",
+      "method": "lista",
+      "seed": 43,
+      "epoch": 288
+    },
+    {
+      "setting": "geometry",
+      "method": "lista",
+      "seed": 71,
+      "epoch": 297
+    },
+    {
+      "setting": "geometry",
+      "method": "lista",
+      "seed": 101,
+      "epoch": 298
+    },
+    {
+      "setting": "gaussian",
+      "method": "mlp",
+      "seed": 17,
+      "epoch": 12
+    },
+    {
+      "setting": "gaussian",
+      "method": "mlp",
+      "seed": 29,
+      "epoch": 4
+    },
+    {
+      "setting": "gaussian",
+      "method": "mlp",
+      "seed": 43,
+      "epoch": 0
+    },
+    {
+      "setting": "gaussian",
+      "method": "mlp",
+      "seed": 71,
+      "epoch": 7
+    },
+    {
+      "setting": "gaussian",
+      "method": "mlp",
+      "seed": 101,
+      "epoch": 14
+    },
+    {
+      "setting": "gaussian",
+      "method": "lista",
+      "seed": 17,
+      "epoch": 93
+    },
+    {
+      "setting": "gaussian",
+      "method": "lista",
+      "seed": 29,
+      "epoch": 244
+    },
+    {
+      "setting": "gaussian",
+      "method": "lista",
+      "seed": 43,
+      "epoch": 223
+    },
+    {
+      "setting": "gaussian",
+      "method": "lista",
+      "seed": 71,
+      "epoch": 90
+    },
+    {
+      "setting": "gaussian",
+      "method": "lista",
+      "seed": 101,
+      "epoch": 252
+    },
+    {
+      "setting": "noise",
+      "method": "mlp",
+      "seed": 17,
+      "epoch": 109
+    },
+    {
+      "setting": "noise",
+      "method": "mlp",
+      "seed": 29,
+      "epoch": 299
+    },
+    {
+      "setting": "noise",
+      "method": "mlp",
+      "seed": 43,
+      "epoch": 167
+    },
+    {
+      "setting": "noise",
+      "method": "mlp",
+      "seed": 71,
+      "epoch": 173
+    },
+    {
+      "setting": "noise",
+      "method": "mlp",
+      "seed": 101,
+      "epoch": 296
+    },
+    {
+      "setting": "noise",
+      "method": "lista",
+      "seed": 17,
+      "epoch": 240
+    },
+    {
+      "setting": "noise",
+      "method": "lista",
+      "seed": 29,
+      "epoch": 264
+    },
+    {
+      "setting": "noise",
+      "method": "lista",
+      "seed": 43,
+      "epoch": 224
+    },
+    {
+      "setting": "noise",
+      "method": "lista",
+      "seed": 71,
+      "epoch": 243
+    },
+    {
+      "setting": "noise",
+      "method": "lista",
+      "seed": 101,
+      "epoch": 193
+    },
+    {
+      "setting": "eight_rep",
+      "method": "mlp",
+      "seed": 17,
+      "epoch": 296
+    },
+    {
+      "setting": "eight_rep",
+      "method": "mlp",
+      "seed": 29,
+      "epoch": 284
+    },
+    {
+      "setting": "eight_rep",
+      "method": "mlp",
+      "seed": 43,
+      "epoch": 283
+    },
+    {
+      "setting": "eight_rep",
+      "method": "mlp",
+      "seed": 71,
+      "epoch": 293
+    },
+    {
+      "setting": "eight_rep",
+      "method": "mlp",
+      "seed": 101,
+      "epoch": 279
+    },
+    {
+      "setting": "eight_rep",
+      "method": "lista",
+      "seed": 17,
+      "epoch": 288
+    },
+    {
+      "setting": "eight_rep",
+      "method": "lista",
+      "seed": 29,
+      "epoch": 286
+    },
+    {
+      "setting": "eight_rep",
+      "method": "lista",
+      "seed": 43,
+      "epoch": 266
+    },
+    {
+      "setting": "eight_rep",
+      "method": "lista",
+      "seed": 71,
+      "epoch": 299
+    },
+    {
+      "setting": "eight_rep",
+      "method": "lista",
+      "seed": 101,
+      "epoch": 297
+    },
+    {
+      "setting": "gaussian_quad",
+      "method": "mlp",
+      "seed": 17,
+      "epoch": 12
+    },
+    {
+      "setting": "gaussian_quad",
+      "method": "mlp",
+      "seed": 29,
+      "epoch": 7
+    },
+    {
+      "setting": "gaussian_quad",
+      "method": "mlp",
+      "seed": 43,
+      "epoch": 10
+    },
+    {
+      "setting": "gaussian_quad",
+      "method": "mlp",
+      "seed": 71,
+      "epoch": 15
+    },
+    {
+      "setting": "gaussian_quad",
+      "method": "mlp",
+      "seed": 101,
+      "epoch": 0
+    },
+    {
+      "setting": "gaussian_quad",
+      "method": "lista",
+      "seed": 17,
+      "epoch": 235
+    },
+    {
+      "setting": "gaussian_quad",
+      "method": "lista",
+      "seed": 29,
+      "epoch": 133
+    },
+    {
+      "setting": "gaussian_quad",
+      "method": "lista",
+      "seed": 43,
+      "epoch": 175
+    },
+    {
+      "setting": "gaussian_quad",
+      "method": "lista",
+      "seed": 71,
+      "epoch": 94
+    },
+    {
+      "setting": "gaussian_quad",
+      "method": "lista",
+      "seed": 101,
+      "epoch": 218
+    },
+    {
+      "setting": "noise_matched",
+      "method": "mlp",
+      "seed": 17,
+      "epoch": 210
+    },
+    {
+      "setting": "noise_matched",
+      "method": "mlp",
+      "seed": 29,
+      "epoch": 255
+    },
+    {
+      "setting": "noise_matched",
+      "method": "mlp",
+      "seed": 43,
+      "epoch": 297
+    },
+    {
+      "setting": "noise_matched",
+      "method": "mlp",
+      "seed": 71,
+      "epoch": 297
+    },
+    {
+      "setting": "noise_matched",
+      "method": "mlp",
+      "seed": 101,
+      "epoch": 220
+    },
+    {
+      "setting": "noise_matched",
+      "method": "lista",
+      "seed": 17,
+      "epoch": 293
+    },
+    {
+      "setting": "noise_matched",
+      "method": "lista",
+      "seed": 29,
+      "epoch": 295
+    },
+    {
+      "setting": "noise_matched",
+      "method": "lista",
+      "seed": 43,
+      "epoch": 266
+    },
+    {
+      "setting": "noise_matched",
+      "method": "lista",
+      "seed": 71,
+      "epoch": 278
+    },
+    {
+      "setting": "noise_matched",
+      "method": "lista",
+      "seed": 101,
+      "epoch": 295
+    }
+  ],
+  "maximum_replay_difference": 0.0,
+  "lasso_convergence_checks": 176,
+  "gmm_predictions_replayed": true
+}

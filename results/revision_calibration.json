@@ -1,0 +1,28 @@
+{
+  "covariance_refinement_relative_errors": [
+    3.577861705349173e-16,
+    3.244645119076785e-16
+  ],
+  "covariance_trace": 1.0,
+  "minimum_eigenvalue": -2.6350440864339826e-17,
+  "sampling_factor_relative_error": 1.348477973144589e-14,
+  "original_mc_relative_error": 0.013835782470678216,
+  "primary_linear_risks": [
+    0.37313124307254664,
+    0.3850181448522642
+  ],
+  "matched_noise": [
+    0.00192117972817642,
+    0.005786766388587215
+  ],
+  "matched_linear_risks": [
+    0.37313124307254664,
+    0.38501814485226404
+  ],
+  "old_alternative_linear_risks": [
+    0.7161311020853472,
+    0.9364693070264773
+  ],
+  "primary_condition": 282.01029564597724,
+  "alternative_condition": 4.981202780419906
+}
