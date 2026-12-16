@@ -151,7 +151,3 @@ The solution basis builds on
 > A. H. Babayan and R. M. Veziryan. On an efficient solution of the Dirichlet problem for properly elliptic equation in the elliptic domain. *J. Contemp. Mathemat. Anal.*, 59, 77–87 (2024).
 
 If you use this code, please cite it as described in `CITATION.cff`.
-
-## License
-
-**TODO: choose a license.**
